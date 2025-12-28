@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Мини Инстаграм</string>
+    <string name="home">Лента</string>
+    <string name="search">Поиск</string>
+    <string name="profile">Профиль</string>
+    <string name="battery">Батарея: %1$d%%</string>
+    <string name="delete_post">Удалить пост</string>
+</resources>
